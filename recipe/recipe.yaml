@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.11.0"
+  version: "0.12.0"
 
 package:
   name: gridpin
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/gridpin/gridpin-${{ version }}.tar.gz
-  sha256: 36ffd38b515499444a3dddc0a66159ab4ffe2d688a245b38bc87d2a3e6ac9078
+  sha256: 4682c2d5ed96d7d1d88052f007c8cf3baa186493a2e3d9f49cb0ae37772565f5
 
 build:
   number: 0
